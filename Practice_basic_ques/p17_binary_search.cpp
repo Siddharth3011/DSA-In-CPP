@@ -26,3 +26,6 @@ int main(){
     cout<<bin_srch(vec, tar)<<endl;
 
 }
+
+
+//solved with time complexity logn, as we are solving the problem using binary search. in which we don't have to go to each element and search for it.
